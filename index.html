@@ -1,1 +1,145 @@
-https://github.com/sadiakashif811/sadia-birthday.git
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Happy Birthday Sadia 🎀</title>
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #ffd6e7, #fff0f6, #f5d6ff);
+            overflow: hidden;
+        }
+
+        .card {
+            width: 85%;
+            max-width: 400px;
+            padding: 35px 20px;
+            background: rgba(255,255,255,0.85);
+            border-radius: 30px;
+            box-shadow: 0 15px 40px rgba(200,80,140,0.25);
+        }
+
+        .cake {
+            font-size: 70px;
+        }
+
+        h1 {
+            color: #e75491;
+            font-size: 30px;
+        }
+
+        h2 {
+            color: #c65387;
+        }
+
+        p {
+            color: #70405a;
+            line-height: 1.7;
+        }
+
+        button {
+            border: none;
+            padding: 14px 25px;
+            border-radius: 30px;
+            background: #f36fa5;
+            color: white;
+            font-size: 16px;
+        }
+
+        #message {
+            display: none;
+            margin-top: 20px;
+        }
+
+        .heart {
+            position: absolute;
+            bottom: -30px;
+            font-size: 25px;
+            animation: float 5s linear;
+        }
+
+        @keyframes float {
+            from {
+                transform: translateY(0);
+                opacity: 1;
+            }
+
+            to {
+                transform: translateY(-110vh);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+
+        <div class="cake">🎂</div>
+
+        <h1>Happy Birthday Sadia! 🎀</h1>
+
+        <h2>My Special Friend 💗</h2>
+
+        <p>
+            Today is your special day! 🥹💕
+            May your life always be filled with
+            happiness, success and beautiful memories.
+        </p>
+
+        <button onclick="surprise()">
+            💌 Open Your Surprise
+        </button>
+
+        <div id="message">
+            <p>
+                🌸 You deserve all the happiness in the world! 🌸
+                <br><br>
+                Stay happy, keep smiling and never change
+                your beautiful heart. 💗
+                <br><br>
+                <b>HAPPY BIRTHDAY SADIA! 🎂🎀✨</b>
+            </p>
+        </div>
+
+    </div>
+
+    <script>
+
+        function surprise() {
+
+            document.getElementById("message").style.display = "block";
+
+            for (let i = 0; i < 30; i++) {
+
+                let heart = document.createElement("div");
+
+                heart.className = "heart";
+
+                heart.innerHTML =
+                    ["💗", "💕", "💖", "🎀", "✨"][Math.floor(Math.random() * 5)];
+
+                heart.style.left = Math.random() * 100 + "vw";
+
+                heart.style.animationDuration =
+                    (Math.random() * 3 + 3) + "s";
+
+                document.body.appendChild(heart);
+
+                setTimeout(function() {
+                    heart.remove();
+                }, 6000);
+            }
+        }
+
+    </script>
+
+</body>
+</html>
